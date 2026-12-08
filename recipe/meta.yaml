@@ -1,4 +1,4 @@
-{% set version = "0.7.2" %}
+{% set version = "0.7.3" %}
 
 package:
   name: oceanval
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/oceanval/oceanval-{{ version }}.tar.gz
-  sha256: 0a84d7accfb68c81320c39f56ca2521f7240b261867b5fc5b166867e6ee49f20
+  sha256: 54cbe7f6f252ef863918ec52d81eff8b072b61bd3a489cbe3d12437ceec751f0
 
 
 build:
